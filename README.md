@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=5%2B+Years+Building+Scalable+Backend+Systems;Async+Python+%7C+FastAPI+%7C+Django+%7C+React.js;Turning+AI+Ideas+into+Production+Reality;Currently%3A+Multi-Agent+Financial+Intelligence+System)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=5%2B+Years+Building+Scalable+Backend+Systems;Async+Python+%7C+FastAPI+%7C+Django+%7C+React.js;Turning+AI+Ideas+into+Production+Reality;Built%3A+Multi-Agent+Financial+Intelligence+System)](https://git.io/typing-svg)
 
 </div>
 
@@ -27,11 +27,11 @@
 
 ```python
 class NaveenSargam:
-    role        = "Python Developer @ Wissen Technology (Client: Morgan Stanley)"
+    role        = "Python Developer @ Morgan Stanley (via Wissen Technology)"
     experience  = "5+ years"
     location    = "Mumbai, India 🇮🇳"
     focus       = ["Scalable Backend Systems", "Async Programming", "AI-Powered Development"]
-    currently   = "Building a Multi-Agent Financial Intelligence System"
+    shipped     = "Multi-Agent Financial Intelligence System"
     learning    = ["Go", "React.js", "Advanced Distributed Computing"]
     ask_me      = ["Python", "FastAPI", "Async Patterns", "RAG", "Agentic AI"]
     fun_fact    = "I've taught myself a new skill every year for 5 years. Every challenge is just undocumented code."
@@ -39,15 +39,23 @@ class NaveenSargam:
 
 ---
 
-## 🚀 What I'm Building Right Now
+## 🚀 Featured Project
 
-<div align="center">
+### 🤖 [Multi-Agent Financial Intelligence System](https://github.com/naveen-sargam/multi-agent-financial-intellegence-system) ✅ Completed
 
-> 🤖 **Multi-Agent Financial Intelligence System**
->
-> A pipeline of three specialized AI agents — one parses user intent, one fetches live financial data, and one synthesizes investment insights. Built to be modular, scalable, and production-ready.
+Ask about a stock in plain English and get an analysis grounded in fetched market data, with bull and bear cases and risks. Three agents are orchestrated with LangGraph:
 
-</div>
+`Intent Parser (LLM)` → `Data Fetcher (yfinance, no LLM)` → `Insight Synthesizer (LLM)`
+
+- 🧱 Typed Pydantic v2 contracts between agents, with clarification and failure branches
+- ⚡ Async FastAPI with live SSE streaming to a built-in chat UI
+- 🛡️ TTL caching, retry with backoff and per-IP rate limiting
+- 🔌 Works with Ollama (local), OpenAI or Anthropic
+- ✅ Unit and integration tests, GitHub Actions CI (ruff, mypy, pytest) and Docker
+
+`Python` `FastAPI` `LangGraph` `LangChain` `Pydantic` `Docker`
+
+[→ View Project](https://github.com/naveen-sargam/multi-agent-financial-intellegence-system)
 
 ---
 
@@ -100,6 +108,7 @@ class NaveenSargam:
 
 ### AI / ML
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 ![Gradio](https://img.shields.io/badge/Gradio-FF7C00?style=for-the-badge&logo=gradio&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
@@ -187,7 +196,7 @@ A React.js clone of Google Gemini featuring:
 
 ## 🎯 2026 Goals
 
-- [ ] 🤖 Ship the Multi-Agent Financial Intelligence System to production
+- [x] 🤖 Build the Multi-Agent Financial Intelligence System
 - [ ] 🐹 Get Go-certified and build a microservice in it
 - [ ] ⚛️ Build a full-stack app with React.js + FastAPI
 - [ ] 📐 Deep-dive into Advanced Distributed Systems design
